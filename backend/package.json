@@ -6,9 +6,9 @@
   "author": "MinhajSadik",
   "license": "MIT",
   "scripts": {
-    "build": "npx tsc",
-    "start": "node src/server.js",
-    "dev": "concurrently \"npx tsc --watch\" \"nodemon -q src/server.js\""
+    "build": "node init && npx tsc",
+    "start": "node init && node dest/server.js",
+    "dev": "node init && concurrently \"npx tsc --watch\" \"nodemon -q dest/server.js\""
   },
   "dependencies": {
     "@types/cors": "^2.8.13",
