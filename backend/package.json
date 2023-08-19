@@ -6,10 +6,10 @@
   "author": "MinhajSadik",
   "license": "MIT",
   "scripts": {
-    "build": "npx tsc",
-    "start": "node dist/server.js",
-    "dev": "concurrently \"npx tsc --watch\" \"nodemon -q dist/server.js\"",
-    "dev-start": "ts-node-dev --respawn --transpile-only server.ts"
+    "build": "node init && npx tsc",
+    "start": "node init && node dist/server.js",
+    "dev": "node init && concurrently \"npx tsc --watch\" \"nodemon -q dist/server.js\"",
+    "dev-start": "node init && ts-node-dev --respawn --transpile-only server.ts"
   },
   "dependencies": {
     "@types/cors": "^2.8.13",
